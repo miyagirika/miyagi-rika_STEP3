@@ -1,0 +1,163 @@
+/* 全体のベース設定 */
+body {
+    font-family: "Yu Gothic", "Helvetica", sans-serif;
+    background-color: #faf8f5;
+    color: #333
+    line-height 1.6;
+    margin: 0;
+    padding: 0;
+}
+/* 全体の余白　 */
+main, section, header, footer, aside, nav {
+    padding: 40px;
+    text-align: center;
+}
+
+/* ヘッダーのデザイン */
+header {
+    background-color: #556b2f;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+header p {
+    margin: 0px 5px 5px 0px;
+}
+
+/* ナビゲーションデザイン */
+nav {
+    background-color: #556b2f;
+    padding: 10px;
+    
+}
+nav ul {
+    list-style: none;
+    padding: 0px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+nav li{
+    margin-right: 15px;
+}
+
+nav a {
+    text-decoration: none;
+    color:white
+    
+    
+}
+
+nav a:hover {
+    color: #eee8aa;
+    font-weight: bold;
+}
+
+/* 各セクションの見出し */
+
+section h2 {
+    display: inline-block;
+    text-align: center;
+    margin-top: 40px;
+    border-bottom: none;   
+}
+
+section h2::after {
+    content: "";
+    display: block;
+    width: auto;
+    height: 3px;
+    background-color: #556b2f;
+    margin: 8px auto 0;
+}
+
+/* カード風デザイン */
+.menu-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.menu-item {
+    width: 300px;
+    text-align: center;
+    background-color: white;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+/* ホバー時 */
+.menu-item:hover{
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+/* 画像調整 */
+img {
+    max-width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border: 1px solid #ccc;
+    border-radius: 20px;
+    margin: 30px 0;
+}
+
+/* お問い合わせ内容の全体スタイル */
+form{
+    width: 80%;
+    max-width: 500px;
+    margin: 20px auto;
+}
+
+/* ラベル */
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 14px;
+    text-align: left;
+    padding-left: 20px;
+}
+
+/* 入力欄　*/
+input[type="text"],
+input[type="email"],
+textarea{
+    width: 90%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+/* テキストエリア */
+textarea {
+    height: 80px;
+    resize: vertical;
+}
+
+/* 送信ボタン　*/
+button {
+    width:90%;
+    padding: 10px;
+    background-color: #556b2f;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color:#556b2f;
+}
+
+/* フッターのスタイル　 */
+footer {
+    background-color: #556b2f;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
